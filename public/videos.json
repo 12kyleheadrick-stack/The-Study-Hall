@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-11T00:00:00.000Z",
+  "topics": {
+    "fractions": [
+      {
+        "videoId": "TuId1spuyoc",
+        "url": "https://www.youtube.com/watch?v=TuId1spuyoc",
+        "title": "Adding fractions with unlike denominators",
+        "channel": "Khan Academy",
+        "channelId": "UC4a-Gbdw7vOaccHmFo40b9g",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "factoring": [
+      {
+        "videoId": "qeByhTF8WEw",
+        "url": "https://www.youtube.com/watch?v=qeByhTF8WEw",
+        "title": "Solving Quadratic Equations By Factoring",
+        "channel": "The Organic Chemistry Tutor",
+        "channelId": "UCtHlI8oCRWn5sqbzhc3sEQQ",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "exponents": [
+      {
+        "videoId": "CZ5ne_mX5_I",
+        "url": "https://www.youtube.com/watch?v=CZ5ne_mX5_I",
+        "title": "Multiplying & dividing powers",
+        "channel": "Khan Academy",
+        "channelId": "UC4a-Gbdw7vOaccHmFo40b9g",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "exponent-props": [
+      {
+        "videoId": "-TpiL4J_yUA",
+        "url": "https://www.youtube.com/watch?v=-TpiL4J_yUA",
+        "title": "Exponents properties 1",
+        "channel": "Khan Academy",
+        "channelId": "UC4a-Gbdw7vOaccHmFo40b9g",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "logs": [
+      {
+        "videoId": "Z5myJ8dg_rM",
+        "url": "https://www.youtube.com/watch?v=Z5myJ8dg_rM",
+        "title": "Intro to logarithms",
+        "channel": "The Organic Chemistry Tutor",
+        "channelId": "UCtHlI8oCRWn5sqbzhc3sEQQ",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "limits": [
+      {
+        "videoId": "54_XRjHhZzI",
+        "url": "https://www.youtube.com/watch?v=54_XRjHhZzI",
+        "title": "Intro to Limits",
+        "channel": "Professor Leonard",
+        "channelId": "UCoHhuummR1c8aR5C4mryq7wQ",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "derivatives": [
+      {
+        "videoId": "CeD4GraKC0Y",
+        "url": "https://www.youtube.com/watch?v=CeD4GraKC0Y",
+        "title": "Definition of derivative",
+        "channel": "Professor Leonard",
+        "channelId": "UCoHhuummR1c8aR5C4mryq7wQ",
+        "score": 1,
+        "publishedAt": ""
+      }
+    ],
+    "rational": [],
+    "functions": [],
+    "ln": [],
+    "trig": [],
+    "sn": []
+  }
+}

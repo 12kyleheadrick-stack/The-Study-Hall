@@ -1,0 +1,37 @@
+{
+  "channels": [
+    {
+      "name": "The Organic Chemistry Tutor",
+      "handle": "@TheOrganicChemistryTutor",
+      "channelId": "UCtHlI8oCRWn5sqbzhc3sEQQ",
+      "topics": [
+        "factoring",
+        "logs",
+        "ln",
+        "functions"
+      ]
+    },
+    {
+      "name": "Khan Academy",
+      "handle": "@khanacademy",
+      "channelId": "UC4a-Gbdw7vOaccHmFo40b9g",
+      "topics": [
+        "fractions",
+        "exponents",
+        "exponent-props",
+        "rational"
+      ]
+    },
+    {
+      "name": "Professor Leonard",
+      "handle": "@ProfessorLeonard",
+      "channelId": "UCoHhuummR1c8aR5C4mryq7wQ",
+      "topics": [
+        "limits",
+        "derivatives",
+        "trig"
+      ]
+    }
+  ],
+  "notes": "Edit this file to add/remove channels. The scanner only pulls from channels listed here. It never uses search results, channel-page URLs, or playlist URLs as video links."
+}

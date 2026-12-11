@@ -1,0 +1,101 @@
+{
+  "topics": [
+    {
+      "key": "fractions",
+      "label": "Fractions",
+      "queries": [
+        "adding fractions unlike denominators",
+        "subtracting fractions unlike denominators",
+        "multiplying dividing fractions"
+      ]
+    },
+    {
+      "key": "factoring",
+      "label": "Factoring quadratics",
+      "queries": [
+        "solving quadratic equations by factoring",
+        "factoring quadratics"
+      ]
+    },
+    {
+      "key": "exponents",
+      "label": "Exponents",
+      "queries": [
+        "multiplying dividing powers exponents",
+        "exponent rules"
+      ]
+    },
+    {
+      "key": "exponent-props",
+      "label": "Exponent properties",
+      "queries": [
+        "exponent properties",
+        "power of a power exponents"
+      ]
+    },
+    {
+      "key": "rational",
+      "label": "Rational expressions",
+      "queries": [
+        "simplifying rational expressions",
+        "adding rational expressions"
+      ]
+    },
+    {
+      "key": "functions",
+      "label": "Functions",
+      "queries": [
+        "function notation domain range",
+        "evaluating functions"
+      ]
+    },
+    {
+      "key": "logs",
+      "label": "Logarithms",
+      "queries": [
+        "intro to logarithms",
+        "logarithm properties"
+      ]
+    },
+    {
+      "key": "ln",
+      "label": "Natural log (ln)",
+      "queries": [
+        "natural logarithm ln",
+        "ln e logarithm"
+      ]
+    },
+    {
+      "key": "trig",
+      "label": "Trig identities",
+      "queries": [
+        "trig identities",
+        "trigonometric identities"
+      ]
+    },
+    {
+      "key": "limits",
+      "label": "Limits",
+      "queries": [
+        "intro to limits",
+        "evaluating limits"
+      ]
+    },
+    {
+      "key": "derivatives",
+      "label": "Derivatives",
+      "queries": [
+        "definition of derivative",
+        "derivative rules power rule"
+      ]
+    },
+    {
+      "key": "sn",
+      "label": "Sequences and series / Sigma notation",
+      "queries": [
+        "sigma notation sequences series",
+        "arithmetic geometric sequences"
+      ]
+    }
+  ]
+}
